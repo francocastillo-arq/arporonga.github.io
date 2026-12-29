@@ -1,0 +1,155 @@
+/* Portafolio de Franco Castillo — estilos comunes a todas las páginas */
+:root {
+  color-scheme: light;
+  --bg: #f6f5f2;
+  --panel: #ffffff;
+  --ink: #161616;
+  --muted: #5e5b55;
+  --line: #d9d6cf;
+  --accent: #c8102e;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 "Archivo", "Helvetica Neue", Arial, sans-serif;
+  overflow-x: clip;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+.wrap { width: min(1240px, 100%); margin: 0 auto; padding: 0 20px; }
+
+/* Cabecera */
+header.top { border-bottom: 1px solid var(--line); background: var(--bg); }
+header.top .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; padding-block: 18px; }
+.marca { font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -0.01em; }
+nav a { text-decoration: none; color: var(--muted); margin-inline-start: 20px; }
+nav a:first-child { margin-inline-start: 0; }
+nav a:hover, nav a:focus-visible { color: var(--ink); }
+
+/* Portada */
+.hero { padding: 64px 0 40px; }
+.hero h1 { font-size: clamp(40px, 8vw, 88px); line-height: 1; letter-spacing: -0.03em; margin: 0 0 18px; font-weight: 700; }
+.hero p { max-width: 60ch; color: var(--muted); font-size: 18px; margin: 0; }
+
+/* Tarjetas de proyectos */
+.seccion { padding: 32px 0 64px; }
+.seccion h2 { font-size: 15px; font-weight: 600; color: var(--muted); margin: 0 0 20px; }
+.grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 28px; }
+.tarjeta { display: block; text-decoration: none; background: var(--panel); border: 1px solid var(--line); }
+.tarjeta img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.tarjeta div { padding: 16px 18px 20px; }
+.tarjeta h3 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+.tarjeta p { margin: 0; color: var(--muted); font-size: 15px; }
+.tarjeta:hover h3, .tarjeta:focus-visible h3 { color: var(--accent); }
+
+/* Página de proyecto */
+.proyecto-cab { padding: 48px 0 28px; }
+.proyecto-cab a.volver { color: var(--muted); text-decoration: none; font-size: 15px; }
+.proyecto-cab h1 { font-size: clamp(40px, 7vw, 76px); line-height: 1.02; letter-spacing: -0.03em; margin: 14px 0 12px; }
+.ficha { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0; margin: 24px 0 0; }
+.ficha dt { font-size: 13px; color: var(--muted); }
+.ficha dd { margin: 2px 0 0; font-weight: 600; }
+.pendiente { color: var(--accent); font-weight: 500; }
+
+/* Galería: desliza de lado, con botones y flechas del teclado */
+.galeria { position: relative; margin: 32px 0; }
+.carrusel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; scrollbar-width: thin; }
+.carrusel figure { flex: 0 0 100%; margin: 0; scroll-snap-align: center; background: #e4e2de; }
+.carrusel img { width: 100%; height: min(72vh, 760px); object-fit: contain; background: #e4e2de; }
+.carrusel figcaption { font-size: 13px; color: var(--muted); padding: 8px 2px; background: var(--bg); }
+.controles { display: flex; gap: 8px; align-items: center; justify-content: flex-end; margin-top: 10px; }
+.controles button { min-width: 44px; min-height: 44px; border: 1px solid var(--ink); background: transparent; color: var(--ink); font: inherit; font-size: 20px; cursor: pointer; }
+.controles button:hover { background: var(--ink); color: var(--bg); }
+.controles button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.contador { font-size: 14px; color: var(--muted); margin-inline-end: auto; }
+
+.texto { max-width: 68ch; font-size: 17px; padding-bottom: 64px; }
+.texto h2 { font-size: 22px; margin: 0 0 10px; }
+
+footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
+
+
+/* ---------- Animaciones (solo si hay JS y el usuario no pidió menos movimiento) ---------- */
+header.top { position: sticky; top: 0; z-index: 10; transition: background .3s, box-shadow .3s; }
+header.top.con-sombra { background: rgba(246,245,242,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--line); }
+
+/* Portada destacada */
+.destacado { display: block; position: relative; overflow: hidden; margin: 8px 0 0; text-decoration: none; color: #fff; background: #111; }
+.destacado img { width: 100%; height: clamp(280px, 62vh, 680px); object-fit: cover; opacity: .9; transform-origin: center; }
+.destacado .leyenda { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 24px; background: linear-gradient(transparent, rgba(0,0,0,.65)); display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; justify-content: space-between; }
+.destacado .leyenda strong { font-size: clamp(28px, 5vw, 48px); letter-spacing: -0.02em; }
+.destacado .leyenda span { font-size: 15px; opacity: .85; }
+
+/* Tarjetas: zoom suave y flecha */
+.tarjeta { overflow: hidden; transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s; }
+.tarjeta .marco { overflow: hidden; }
+.tarjeta img { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.tarjeta h3::after { content: " →"; display: inline-block; opacity: 0; transform: translateX(-6px); transition: opacity .3s, transform .3s; }
+.tarjeta:hover, .tarjeta:focus-visible { transform: translateY(-4px); box-shadow: 0 18px 40px -18px rgba(0,0,0,.35); }
+.tarjeta:hover img, .tarjeta:focus-visible img { transform: scale(1.05); }
+.tarjeta:hover h3::after, .tarjeta:focus-visible h3::after { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Entrada y salida de página: solo el contenido, para que la cabecera fija no salte */
+  html.js main, html.js footer { animation: entrar .7s cubic-bezier(.2,.7,.2,1) both; }
+  html.js header.top { animation: aparecer .5s ease-out both; }
+  html.js body.saliendo main, html.js body.saliendo footer, html.js body.saliendo header.top { animation: salir .26s ease-in both; }
+  @keyframes entrar { from { opacity: 0; transform: translate3d(0, 14px, 0); } }
+  @keyframes aparecer { from { opacity: 0; } }
+  @keyframes salir { to { opacity: 0; transform: translate3d(0, -8px, 0); } }
+
+  /* Título que sube línea por línea */
+  html.js .sube { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+  html.js .sube > span { display: block; animation: subir 1s cubic-bezier(.2,.75,.2,1) both; animation-delay: calc(.15s + var(--d, 0s)); }
+  @keyframes subir { from { transform: translate3d(0, 105%, 0); } }
+
+  /* Aparición al hacer scroll */
+  html.js [data-aparece] { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); }
+  html.js [data-aparece].visible { opacity: 1; transform: none; }
+
+  /* Imagen destacada: se descubre con un zoom lento */
+  html.js .destacado img { transform: scale(1.12); transition: transform 1.8s cubic-bezier(.2,.7,.2,1); }
+  html.js .destacado.visible img { transform: scale(1.02); }
+
+  .carrusel { scroll-behavior: smooth; }
+}
+
+/* Efectos al pasar el mouse: solo en equipos con mouse, para que en el celular no queden pegados */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  html.js .destacado:hover img { transform: scale(1.06); transition-duration: .9s; }
+}
+@media (hover: none) {
+  .tarjeta:hover { transform: none; box-shadow: none; }
+  .tarjeta:hover img { transform: none; }
+  .tarjeta h3::after { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta, .tarjeta img, .tarjeta h3::after { transition: none; }
+}
+
+/* Idea rectora: foto grande + texto */
+.idea { padding: 24px 0 56px; }
+.idea-foto { margin: 0 auto; max-width: 980px; overflow: hidden; background: #e4e2de; }
+.idea-foto img { width: 100%; height: auto; aspect-ratio: 674 / 537; object-fit: cover; }
+.idea-texto { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px 32px; padding-top: 22px; }
+.idea h2 { font-size: clamp(28px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em; margin: 0; color: var(--accent); }
+.idea p { margin: 0; font-size: 18px; max-width: 58ch; }
+@media (max-width: 720px) { .idea-texto { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: no-preference) {
+  /* La foto se descubre de izquierda a derecha, como si se trazara la línea */
+  html.js .idea[data-aparece] { opacity: 1; transform: none; }
+  html.js .idea .idea-foto { clip-path: inset(0 100% 0 0); transition: clip-path 1.4s cubic-bezier(.65,0,.25,1); }
+  html.js .idea .idea-foto img { transform: scale(1.08); transition: transform 2s cubic-bezier(.2,.7,.2,1); }
+  html.js .idea .idea-texto { opacity: 0; transform: translate3d(0, 20px, 0); transition: opacity .8s ease .7s, transform .8s cubic-bezier(.2,.7,.2,1) .7s; }
+  html.js .idea.visible .idea-foto { clip-path: inset(0 0 0 0); }
+  html.js .idea.visible .idea-foto img { transform: none; }
+  html.js .idea.visible .idea-texto { opacity: 1; transform: none; }
+}
+
+/* Distintivo y fila ancha de la ficha */
+.ficha .ancho { grid-column: 1 / -1; }
+.tarjeta .marco { position: relative; }
+.distintivo { position: absolute; top: 12px; left: 12px; z-index: 1; background: var(--accent); color: #fff; font-size: 13px; font-weight: 600; padding: 5px 10px; }

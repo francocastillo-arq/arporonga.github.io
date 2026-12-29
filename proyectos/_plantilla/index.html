@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOMBRE DEL PROYECTO · Franco Castillo</title>
+<meta name="claude:search" content="Página de un proyecto de arquitectura de estudiante dentro de un portafolio. Muestra el título del proyecto, una ficha con curso, año y ubicación, una galería de fotos que se desliza de lado y un texto breve sobre el proyecto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="../../index.html">Franco Castillo</a>
+    <nav><a href="../../index.html#proyectos">Proyectos</a><a href="../../index.html#sobre-mi">Sobre mí</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="proyecto-cab">
+    <a class="volver" href="../../index.html#proyectos">← Proyectos</a>
+    <h1><span class="sube"><span>NOMBRE DEL PROYECTO</span></span></h1>
+    <dl class="ficha" data-aparece style="--d:.2s">
+      <div><dt>Curso</dt><dd>…</dd></div>
+      <div><dt>Año</dt><dd>…</dd></div>
+      <div><dt>Tipo</dt><dd>…</dd></div>
+      <div><dt>Herramientas</dt><dd>…</dd></div>
+    </dl>
+  </section>
+
+  <!-- Galería: pon las fotos en la carpeta fotos/ y una <figure> por foto. -->
+  <section class="galeria" aria-label="Galería de fotos" data-aparece>
+    <div class="carrusel">
+      <figure><img src="fotos/foto-01.jpg" alt="Descripción de la foto 1"></figure>
+      <figure><img src="fotos/foto-02.jpg" alt="Descripción de la foto 2" loading="lazy"></figure>
+    </div>
+    <div class="controles">
+      <span class="contador"></span>
+      <button class="ant" type="button" aria-label="Foto anterior">←</button>
+      <button class="sig" type="button" aria-label="Foto siguiente">→</button>
+    </div>
+  </section>
+
+  <section class="texto" data-aparece>
+    <h2>Sobre el proyecto</h2>
+    <p>Texto breve del proyecto.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Franco Castillo</div></footer>
+<script src="../../assets/galeria.js"></script>
+<script src="../../assets/anim.js"></script>
+</body>
+</html>
