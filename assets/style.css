@@ -30,12 +30,12 @@ nav a:first-child { margin-inline-start: 0; }
 nav a:hover, nav a:focus-visible { color: var(--ink); }
 
 /* Portada */
-.hero { padding: 64px 0 40px; }
+.hero { padding-block: 64px 40px; }
 .hero h1 { font-size: clamp(40px, 8vw, 88px); line-height: 1; letter-spacing: -0.03em; margin: 0 0 18px; font-weight: 700; }
 .hero p { max-width: 60ch; color: var(--muted); font-size: 18px; margin: 0; }
 
 /* Tarjetas de proyectos */
-.seccion { padding: 32px 0 64px; }
+.seccion { padding-block: 32px 64px; }
 .seccion h2 { font-size: 15px; font-weight: 600; color: var(--muted); margin: 0 0 20px; }
 .grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 28px; }
 .tarjeta { display: block; text-decoration: none; background: var(--panel); border: 1px solid var(--line); }
@@ -56,9 +56,10 @@ nav a:hover, nav a:focus-visible { color: var(--ink); }
 
 /* Galería: desliza de lado, con botones y flechas del teclado */
 .galeria { position: relative; margin: 32px 0; }
-.carrusel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; scrollbar-width: thin; }
-.carrusel figure { flex: 0 0 100%; margin: 0; scroll-snap-align: center; background: #e4e2de; }
-.carrusel img { width: 100%; height: min(72vh, 760px); object-fit: contain; background: #e4e2de; }
+.carrusel { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; scrollbar-width: none; }
+.carrusel::-webkit-scrollbar { display: none; }
+.carrusel figure { flex: 0 0 100%; margin: 0; scroll-snap-align: center; background: #111; }
+.carrusel img { width: 100%; height: auto; aspect-ratio: 674 / 537; max-height: 80vh; object-fit: contain; background: #111; }
 .carrusel figcaption { font-size: 13px; color: var(--muted); padding: 8px 2px; background: var(--bg); }
 .controles { display: flex; gap: 8px; align-items: center; justify-content: flex-end; margin-top: 10px; }
 .controles button { min-width: 44px; min-height: 44px; border: 1px solid var(--ink); background: transparent; color: var(--ink); font: inherit; font-size: 20px; cursor: pointer; }
