@@ -156,3 +156,7 @@ header.top.con-sombra { background: rgba(246,245,242,.86); backdrop-filter: blur
 .distintivo { position: absolute; top: 12px; left: 12px; z-index: 1; background: var(--accent); color: #fff; font-size: 13px; font-weight: 600; padding: 5px 10px; }
 a.correo { color: var(--accent); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
 footer a { color: inherit; }
+
+/* Galería con fotos verticales (por ejemplo, fotos de celular) */
+.carrusel.vertical img { aspect-ratio: 3 / 4; }
+.idea-foto.horizontal img { aspect-ratio: 1200 / 957; }
