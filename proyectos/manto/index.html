@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manto · Franco Castillo</title>
-<meta name="claude:search" content="Página de un proyecto de arquitectura de estudiante dentro de un portafolio. Muestra el título del proyecto, una ficha con curso, año y ubicación, una galería de fotos que se desliza de lado y un texto breve sobre el proyecto y la historia personal detrás de él.">
+<meta name="claude:search" content="Página de un proyecto de arquitectura de estudiante dentro de un portafolio. Muestra el título del proyecto, una ficha con curso y ubicación, una galería de fotos que se desliza de lado, datos técnicos con plano de ubicación, planta y cortes y un texto breve sobre el proyecto y la historia personal detrás de él.">
 <meta name="description" content="Manto: polideportivo con cubierta paramétrica diseñado en Rhino 8 y Grasshopper por Franco Castillo para el Taller de Arquitectura V de la USAT. Inspirado en el Parque de Monsefú.">
 <link rel="canonical" href="https://francocastillo-arq.github.io/proyectos/manto/">
 <meta property="og:type" content="article">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=4">
+<link rel="stylesheet" href="../../assets/style.css?v=8">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -32,6 +32,7 @@
     <h1><span class="sube"><span>Manto</span></span></h1>
     <dl class="ficha" data-aparece style="--d:.2s">
       <div><dt>Curso</dt><dd>Taller de Arquitectura V</dd></div>
+      <div><dt>Ubicación</dt><dd>Las Palmas II, Chiclayo</dd></div>
       <div><dt>Tipo</dt><dd>Polideportivo con cubierta paramétrica</dd></div>
       <div><dt>Herramientas</dt><dd>Rhino 8 y Grasshopper</dd></div>
       <div><dt>Inspiración</dt><dd>Parque de Monsefú</dd></div>
@@ -70,6 +71,41 @@
       <button class="ant" type="button" aria-label="Foto anterior">←</button>
       <button class="sig" type="button" aria-label="Foto siguiente">→</button>
     </div>
+  </section>
+
+  <section class="datos" aria-label="Datos técnicos" data-aparece>
+    <h2>Datos técnicos</h2>
+    <div class="datos-grid">
+      <figure class="datos-mapa">
+        <img src="fotos/manto-ubicacion.jpg" alt="Plano de ubicación del terreno en Las Palmas II, Chiclayo, marcado en celeste" loading="lazy" width="790" height="448">
+        <figcaption>Ubicación: Las Palmas II, Chiclayo, Lambayeque, Perú</figcaption>
+      </figure>
+      <dl class="datos-lista">
+        <div><dt>Uso</dt><dd>Polideportivo</dd></div>
+        <div><dt>Área del terreno</dt><dd>4585.427 m²</dd></div>
+        <div><dt>Área construida</dt><dd>1000 m²</dd></div>
+        <div><dt>Niveles</dt><dd>2</dd></div>
+        <div><dt>Sistema estructural</dt><dd>Pórticos de concreto y acero</dd></div>
+        <div><dt>Materiales principales</dt><dd>Acero estructural, concreto armado y celosía cerámica</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="cortes" aria-label="Planta y cortes" data-aparece>
+    <h2>Planta y cortes</h2>
+    <figure>
+      <a href="fotos/manto-planta.jpg"><img src="fotos/manto-planta.jpg" alt="Planta general de Manto: las canchas, la losa deportiva, la cafetería, los servicios, las áreas verdes y los recorridos curvos" loading="lazy" width="2400" height="1601"></a>
+      <figcaption>Planta general</figcaption>
+    </figure>
+    <figure>
+      <a href="fotos/manto-corte-a.jpg"><img src="fotos/manto-corte-a.jpg" alt="Corte A-A de Manto: la cubierta paramétrica apoyada en soportes en forma de copa, la cancha bajo la cubierta y la rampa roja" loading="lazy" width="2400" height="661"></a>
+      <figcaption>Corte A-A</figcaption>
+    </figure>
+    <figure>
+      <a href="fotos/manto-corte-rampa.jpg"><img src="fotos/manto-corte-rampa.jpg" alt="Corte longitudinal de Manto con la rampa roja que sube bajo la cubierta" loading="lazy" width="2400" height="524"></a>
+      <figcaption>Corte longitudinal con la rampa roja</figcaption>
+    </figure>
+    <p class="nota-ia">Los cortes tienen retoques ligeros con IA, sin cambiar mucho el dibujo original.</p>
   </section>
 
   <section class="idea" data-aparece>

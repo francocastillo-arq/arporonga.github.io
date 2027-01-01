@@ -192,3 +192,30 @@ footer a { color: inherit; }
   html.js .manifiesto .trazo path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.6s cubic-bezier(.65,0,.25,1) .4s; }
   html.js .manifiesto.visible .trazo path { stroke-dashoffset: 0; }
 }
+
+/* Cortes: imágenes muy horizontales, completas y sin recorte */
+.cortes { padding: 8px 0 48px; }
+.cortes h2 { font-size: clamp(24px, 3.5vw, 34px); letter-spacing: -0.02em; margin: 0 0 18px; }
+.cortes figure { margin: 0 0 28px; background: #fff; border: 1px solid var(--line); }
+.cortes img { width: 100%; height: auto; display: block; }
+.cortes figcaption { font-size: 14px; color: var(--muted); padding: 10px 14px; border-top: 1px solid var(--line); background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) {
+  html.js .cortes figure { opacity: 0; transform: translate3d(0, 24px, 0); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  html.js .cortes figure:nth-of-type(2) { transition-delay: .15s; }
+  html.js .cortes.visible figure { opacity: 1; transform: none; }
+}
+html.js .cortes[data-aparece] { opacity: 1; transform: none; }
+.cortes .nota-ia { font-size: 13px; color: var(--muted); margin: -12px 0 0; }
+
+/* Datos técnicos: plano de ubicación + lista */
+.datos { padding: 8px 0 48px; }
+.datos h2 { font-size: clamp(24px, 3.5vw, 34px); letter-spacing: -0.02em; margin: 0 0 18px; }
+.datos-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.datos-mapa { margin: 0; border: 1px solid var(--line); background: #fff; }
+.datos-mapa img { width: 100%; height: auto; display: block; }
+.datos-mapa figcaption { font-size: 14px; color: var(--muted); padding: 10px 14px; border-top: 1px solid var(--line); background: var(--bg); }
+.datos-lista { margin: 0; border-top: 1px solid var(--line); }
+.datos-lista > div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.datos-lista dt { font-size: 14px; color: var(--muted); }
+.datos-lista dd { margin: 0; font-weight: 600; }
+@media (max-width: 720px) { .datos-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; } .datos-lista > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
