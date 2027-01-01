@@ -261,3 +261,30 @@ html.js .insp-pasos { display: flex; }
   html.js .insp-escena .insp-parque { transform: scale(1.04); }
   html.js .insp-escena.dibujar .insp-parque { transform: none; }
 }
+
+/* Manto: primera intención de la maqueta */
+.primera { max-width: 980px; margin: 0 auto; padding: 8px 0 64px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+.primera-foto { margin: 0; overflow: hidden; background: #e4e2de; }
+.primera-foto img { display: block; width: 100%; height: auto; }
+.primera-etiqueta { margin: 0 0 8px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.primera h2 { font-size: clamp(24px, 3vw, 34px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 12px; }
+.primera-texto p:last-child { margin: 0; font-size: 18px; max-width: 40ch; }
+@media (max-width: 720px) { .primera { grid-template-columns: minmax(0, 1fr); gap: 18px; } }
+@media (prefers-reduced-motion: no-preference) {
+  html.js .primera[data-aparece] { opacity: 1; transform: none; }
+  html.js .primera .primera-foto { clip-path: inset(0 0 100% 0); transition: clip-path 1.2s cubic-bezier(.65,0,.25,1); }
+  html.js .primera .primera-texto { opacity: 0; transform: translate3d(0, 16px, 0); transition: opacity .8s ease .5s, transform .8s cubic-bezier(.2,.7,.2,1) .5s; }
+  html.js .primera.visible .primera-foto { clip-path: inset(0 0 0 0); }
+  html.js .primera.visible .primera-texto { opacity: 1; transform: none; }
+}
+
+/* Tániriheim: otra foto de proceso dentro de "En proceso" */
+.proceso-extra { max-width: 980px; margin: 48px auto 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px 32px; }
+.proceso-extra img { grid-column: 1 / -1; display: block; width: 100%; height: auto; background: #e4e2de; }
+.proceso-extra figcaption { grid-column: 2; font-size: 18px; max-width: 58ch; }
+@media (max-width: 720px) { .proceso-extra { grid-template-columns: minmax(0, 1fr); margin-top: 36px; } .proceso-extra figcaption { grid-column: 1; } }
+
+/* Manto: foto en la sala de exposición */
+.sala { max-width: 620px; margin: -24px 0 64px; }
+.sala img { display: block; width: 100%; height: auto; background: #e4e2de; }
+.sala figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
