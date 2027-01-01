@@ -160,3 +160,11 @@ footer a { color: inherit; }
 /* Galería con fotos verticales (por ejemplo, fotos de celular) */
 .carrusel.vertical img { aspect-ratio: 3 / 4; }
 .idea-foto.horizontal img { aspect-ratio: 1200 / 957; }
+
+/* Sobre mí con foto */
+.sobre-mi { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 32px; align-items: end; }
+.sobre-mi-foto { margin: 0; }
+.sobre-mi-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--line); }
+.sobre-mi-foto figcaption { font-size: 13px; color: var(--muted); padding-top: 8px; }
+.sobre-mi-texto p { font-size: 18px; max-width: 52ch; margin: 0 0 12px; }
+@media (max-width: 720px) { .sobre-mi { grid-template-columns: minmax(0, 1fr); gap: 20px; } .sobre-mi-foto { max-width: 360px; } }
