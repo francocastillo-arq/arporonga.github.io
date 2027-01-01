@@ -168,3 +168,27 @@ footer a { color: inherit; }
 .sobre-mi-foto figcaption { font-size: 13px; color: var(--muted); padding-top: 8px; }
 .sobre-mi-texto p { font-size: 18px; max-width: 52ch; margin: 0 0 12px; }
 @media (max-width: 720px) { .sobre-mi { grid-template-columns: minmax(0, 1fr); gap: 20px; } .sobre-mi-foto { max-width: 360px; } }
+
+/* Sobre mí ampliado: manifiesto, perfil y contacto */
+.manifiesto { max-width: 900px; margin: 0 0 40px; }
+.manifiesto p { font-size: clamp(26px, 3.6vw, 42px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; margin: 0; }
+.trazo { display: block; width: min(420px, 80%); height: 28px; margin-top: 14px; overflow: visible; }
+.trazo path { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.perfil { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0 32px; margin: 48px 0 0; border-top: 1px solid var(--line); }
+.perfil > div { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.perfil dt { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.perfil dd { margin: 0; font-size: 16px; }
+.perfil ul { margin: 0; padding-left: 18px; }
+.perfil ul li + li { margin-top: 2px; }
+.perfil ul.etiquetas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.etiquetas li { border: 1px solid var(--line); background: var(--panel); padding: 3px 10px; font-size: 14px; margin: 0 !important; }
+.etiquetas li.propia { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.busco { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; margin-top: 40px; padding: 28px; background: var(--ink); color: var(--bg); }
+.busco p { margin: 0; font-size: 18px; max-width: 52ch; }
+.boton { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 18px; overflow-wrap: anywhere; transition: transform .3s, box-shadow .3s; }
+.boton:hover, .boton:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px -12px rgba(200,16,46,.8); }
+@media (prefers-reduced-motion: no-preference) {
+  /* La línea roja se dibuja sola, como un trazo a mano */
+  html.js .manifiesto .trazo path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.6s cubic-bezier(.65,0,.25,1) .4s; }
+  html.js .manifiesto.visible .trazo path { stroke-dashoffset: 0; }
+}
