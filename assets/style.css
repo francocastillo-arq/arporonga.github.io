@@ -288,3 +288,8 @@ html.js .insp-pasos { display: flex; }
 .sala { max-width: 620px; margin: -24px 0 64px; }
 .sala img { display: block; width: 100%; height: auto; background: #e4e2de; }
 .sala figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
+/* Selector de idioma ES / EN */
+nav .idioma { display: inline-flex; gap: 8px; margin-inline-start: 20px; padding-inline-start: 20px; border-inline-start: 1px solid var(--line); font-size: 14px; letter-spacing: .04em; }
+nav .idioma a { margin-inline-start: 0; }
+nav .idioma b { font-weight: 600; color: var(--ink); }

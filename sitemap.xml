@@ -1,7 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://francocastillo-arq.github.io/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://francocastillo-arq.github.io/proyectos/manto/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://francocastillo-arq.github.io/proyectos/taniriheim/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://francocastillo-arq.github.io/proyectos/beyonsphere/</loc><lastmod>2026-12-31</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://francocastillo-arq.github.io/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/en/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/proyectos/manto/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/proyectos/manto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/proyectos/manto/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/en/proyectos/manto/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/proyectos/manto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/proyectos/manto/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/proyectos/taniriheim/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/proyectos/taniriheim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/proyectos/taniriheim/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/en/proyectos/taniriheim/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/proyectos/taniriheim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/proyectos/taniriheim/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/proyectos/beyonsphere/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/proyectos/beyonsphere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/proyectos/beyonsphere/"/>
+  </url>
+  <url><loc>https://francocastillo-arq.github.io/en/proyectos/beyonsphere/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://francocastillo-arq.github.io/proyectos/beyonsphere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://francocastillo-arq.github.io/en/proyectos/beyonsphere/"/>
+  </url>
 </urlset>
