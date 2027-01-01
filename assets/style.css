@@ -219,3 +219,45 @@ html.js .cortes[data-aparece] { opacity: 1; transform: none; }
 .datos-lista dt { font-size: 14px; color: var(--muted); }
 .datos-lista dd { margin: 0; font-weight: 600; }
 @media (max-width: 720px) { .datos-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; } .datos-lista > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
+
+/* Manto: de las copas del parque a la cubierta (línea roja animada) */
+.insp-escena { position: relative; margin: 0 auto; max-width: 980px; aspect-ratio: 4 / 3; overflow: hidden; background: #e4e2de; }
+.insp-escena img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.1s ease, transform 6s ease-out; }
+.insp-maqueta { opacity: 0; }
+.insp-escena[data-fase="maqueta"] .insp-maqueta { opacity: 1; }
+.insp-escena svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.insp-escena path { fill: none; stroke: var(--accent); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.insp-escena .insp-onda { stroke-width: 5; }
+.insp-troncos path, .insp-soportes path { transition: opacity .5s ease; }
+.insp-soportes path { opacity: 0; }
+.insp-escena[data-fase="maqueta"] .insp-soportes path { opacity: 1; }
+.insp-escena[data-fase="maqueta"] .insp-troncos path { opacity: 0; }
+.insp-pasos { display: none; max-width: 980px; margin: 14px auto 0; align-items: center; gap: 12px; }
+html.js .insp-pasos { display: flex; }
+.insp-pasos button { font: inherit; font-size: 14px; letter-spacing: .02em; color: var(--muted); background: none; border: 0; padding: 6px 0; cursor: pointer; transition: color .3s ease; }
+.insp-pasos button[aria-pressed="true"] { color: var(--accent); }
+.insp-pasos button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.insp-puente { flex: 0 1 90px; height: 2px; background: #d8d5d0; position: relative; overflow: hidden; }
+.insp-puente::after { content: ""; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 1.2s cubic-bezier(.65,0,.25,1); }
+.insp-pasos.en-maqueta .insp-puente::after { transform: scaleX(1); }
+@media (max-width: 720px) { .insp-escena path { stroke-width: 3; } .insp-escena .insp-onda { stroke-width: 4; } }
+@media (prefers-reduced-motion: no-preference) {
+  html.js .insp-escena path { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  html.js .insp-escena .insp-onda { transition: stroke-dashoffset 2.6s cubic-bezier(.45,0,.2,1); }
+  html.js .insp-escena .insp-troncos path { transition: stroke-dashoffset 1.2s cubic-bezier(.3,0,.2,1) var(--r, 0s), opacity .5s ease; }
+  html.js .insp-troncos path:nth-child(1) { --r: 1.6s; }
+  html.js .insp-troncos path:nth-child(2) { --r: 1.9s; }
+  html.js .insp-troncos path:nth-child(3) { --r: 2.2s; }
+  html.js .insp-troncos path:nth-child(4) { --r: 2.5s; }
+  html.js .insp-escena .insp-soportes path { transition: stroke-dashoffset .35s ease, opacity .35s ease; }
+  html.js .insp-escena.dibujar .insp-onda,
+  html.js .insp-escena.dibujar .insp-troncos path { stroke-dashoffset: 0; }
+  html.js .insp-escena.dibujar[data-fase="maqueta"] .insp-soportes path { stroke-dashoffset: 0; transition: stroke-dashoffset .8s cubic-bezier(.3,0,.2,1) var(--r, 0s), opacity .2s ease var(--r, 0s); }
+  html.js .insp-soportes path:nth-child(1) { --r: .7s; }
+  html.js .insp-soportes path:nth-child(2) { --r: .85s; }
+  html.js .insp-soportes path:nth-child(3) { --r: 1s; }
+  html.js .insp-soportes path:nth-child(4) { --r: 1.15s; }
+  html.js .insp-soportes path:nth-child(5) { --r: 1.3s; }
+  html.js .insp-escena .insp-parque { transform: scale(1.04); }
+  html.js .insp-escena.dibujar .insp-parque { transform: none; }
+}
